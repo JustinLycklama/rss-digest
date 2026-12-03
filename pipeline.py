@@ -249,8 +249,14 @@ def backfill_display_dates(all_archives):
 
 
 def drop_past_events(archive):
-    today = datetime.now(UTC).date().isoformat()
-    kept = [a for a in archive if not a.get("event_date") or a["event_date"] >= today]
+    now = datetime.now(UTC)
+    today = now.date().isoformat()
+    undated_cutoff = now - timedelta(days=7)
+    kept = [
+        a for a in archive
+        if (a["event_date"] >= today if a.get("event_date")
+            else datetime.fromisoformat(a["added_at"]) > undated_cutoff)
+    ]
     if len(kept) < len(archive):
         print(f"  Dropped {len(archive) - len(kept)} past events")
     return kept

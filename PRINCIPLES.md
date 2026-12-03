@@ -26,6 +26,7 @@ The point of this pipeline is a calm replacement for social media: a small, trus
 ## 6. Freshness matches the content
 - Archive windows should match how long the content stays useful. Events that have already happened shouldn't stay around. News is stale after days, not months.
 - Event feeds (`event_feed=True`) store an `event_date`, taken from the source or extracted by the Claude filter, and items drop once that date passes. A post's date says nothing about when its event happens.
+- Event items with no known date expire 7 days after they're added. An undated event is never trusted to still be upcoming.
 
 ## 7. The archive is for dedupe, not display depth
 - Archives exist so the pipeline doesn't re-evaluate or re-post items. Keep `archive_days` short (unfiltered feeds like XKCD: 14 days). A long archive mostly causes old items to resurface when something breaks.
