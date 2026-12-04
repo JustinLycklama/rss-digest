@@ -1,0 +1,79 @@
+[
+  {
+    "guid": "ffdb0dd252e48982c4e9e0f006a3f7273a743ebe",
+    "source": "XKCD",
+    "title": "the xkcd store is back",
+    "desc": "",
+    "link": "https://store.xkcd.com/",
+    "image": "https://imgs.xkcd.com/store_news/news_back.png",
+    "pub_date": "Thu, 03 Dec 2026 05:00:00 +0000",
+    "added_at": "2026-12-03T12:21:23.917970+00:00",
+    "display_date": "Thu, 03 Dec 2026 09:41:23 +0000"
+  },
+  {
+    "guid": "bf0862210f88c4bcc766ae58960115d83701fdbf",
+    "source": "XKCD",
+    "title": "Dark Water",
+    "desc": "",
+    "link": "https://xkcd.com/3332/",
+    "image": "https://imgs.xkcd.com/comics/dark_water.png",
+    "pub_date": "Wed, 02 Dec 2026 05:00:00 +0000",
+    "added_at": "2026-12-03T05:32:47.191593+00:00",
+    "display_date": "Thu, 03 Dec 2026 03:21:52 +0000"
+  },
+  {
+    "guid": "643e5ee092478302a650a7475083233e0e961760",
+    "source": "XKCD",
+    "title": "Home Advice",
+    "desc": "",
+    "link": "https://xkcd.com/3331/",
+    "image": "https://imgs.xkcd.com/comics/home_advice.png",
+    "pub_date": "Mon, 30 Nov 2026 05:00:00 +0000",
+    "added_at": "2026-11-30T23:10:55.893004+00:00",
+    "display_date": "Mon, 30 Nov 2026 21:10:55 +0000"
+  },
+  {
+    "guid": "1c93e287dc90d7c2b936c5dbd37576f4030f51c6",
+    "source": "XKCD",
+    "title": "Tiny Squirrels",
+    "desc": "",
+    "link": "https://xkcd.com/3330/",
+    "image": "https://imgs.xkcd.com/comics/tiny_squirrels.png",
+    "pub_date": "Fri, 27 Nov 2026 05:00:00 +0000",
+    "added_at": "2026-11-28T18:00:07.794257+00:00",
+    "display_date": "Sat, 28 Nov 2026 14:12:45 +0000"
+  },
+  {
+    "guid": "f11e0dba3bef06fd6b3a53ab572a08d915d75d6f",
+    "source": "XKCD",
+    "title": "Cesium Atom",
+    "desc": "",
+    "link": "https://xkcd.com/3329/",
+    "image": "https://imgs.xkcd.com/comics/cesium_atom.png",
+    "pub_date": "Wed, 25 Nov 2026 05:00:00 +0000",
+    "added_at": "2026-11-26T19:27:33.571025+00:00",
+    "display_date": "Thu, 26 Nov 2026 17:49:22 +0000"
+  },
+  {
+    "guid": "7faccdfd440e42ccef6c6f2b78181ee7dcf29df5",
+    "source": "XKCD",
+    "title": "Ivory Tower Elites",
+    "desc": "",
+    "link": "https://xkcd.com/3328/",
+    "image": "https://imgs.xkcd.com/comics/ivory_tower_elites.png",
+    "pub_date": "Mon, 23 Nov 2026 05:00:00 +0000",
+    "added_at": "2026-11-23T21:56:06.554088+00:00",
+    "display_date": "Mon, 23 Nov 2026 19:52:40 +0000"
+  },
+  {
+    "guid": "fac72f29911977cf997675148219fc8ae91c44f7",
+    "source": "XKCD",
+    "title": "Plate Maintenance",
+    "desc": "",
+    "link": "https://xkcd.com/3327/",
+    "image": "https://imgs.xkcd.com/comics/plate_maintenance.png",
+    "pub_date": "Fri, 20 Nov 2026 05:00:00 +0000",
+    "added_at": "2026-11-21T17:09:57.871541+00:00",
+    "display_date": "Sat, 21 Nov 2026 15:39:58 +0000"
+  }
+]

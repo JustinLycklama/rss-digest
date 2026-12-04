@@ -1,0 +1,159 @@
+{
+  "run_at": "2026-12-04T18:48:22.804602+00:00",
+  "sources": [
+    {
+      "feed": "news",
+      "source": "BBC",
+      "count": 30,
+      "ok": true,
+      "timestamp": "2026-12-04T18:46:26.759933+00:00"
+    },
+    {
+      "feed": "news",
+      "source": "Guardian",
+      "count": 30,
+      "ok": true,
+      "timestamp": "2026-12-04T18:46:26.789126+00:00"
+    },
+    {
+      "feed": "news",
+      "source": "NYT",
+      "count": 19,
+      "ok": true,
+      "timestamp": "2026-12-04T18:46:26.902459+00:00"
+    },
+    {
+      "feed": "news",
+      "source": "CBCCanada",
+      "count": 20,
+      "ok": true,
+      "timestamp": "2026-12-04T18:46:26.985357+00:00"
+    },
+    {
+      "feed": "news",
+      "source": "NPRPolitics",
+      "count": 10,
+      "ok": true,
+      "timestamp": "2026-12-04T18:46:27.207746+00:00"
+    },
+    {
+      "feed": "news",
+      "source": "Verge",
+      "count": 10,
+      "ok": true,
+      "timestamp": "2026-12-04T18:46:27.333467+00:00"
+    },
+    {
+      "feed": "news",
+      "source": "Ars",
+      "count": 20,
+      "ok": true,
+      "timestamp": "2026-12-04T18:46:27.390982+00:00"
+    },
+    {
+      "feed": "news",
+      "source": "CBCToronto",
+      "count": 20,
+      "ok": true,
+      "timestamp": "2026-12-04T18:46:27.427977+00:00"
+    },
+    {
+      "feed": "news",
+      "source": "Spacing",
+      "count": 20,
+      "ok": true,
+      "timestamp": "2026-12-04T18:46:27.587501+00:00"
+    },
+    {
+      "feed": "toronto_raves",
+      "source": "r/TorontoRaves",
+      "count": 0,
+      "ok": true,
+      "timestamp": "2026-12-04T18:47:33.968456+00:00"
+    },
+    {
+      "feed": "toronto_events",
+      "source": "NowToronto",
+      "count": 0,
+      "ok": true,
+      "timestamp": "2026-12-04T18:47:40.105137+00:00"
+    },
+    {
+      "feed": "toronto_events",
+      "source": "MATO",
+      "count": 0,
+      "ok": true,
+      "timestamp": "2026-12-04T18:47:53.034135+00:00"
+    },
+    {
+      "feed": "toronto_events",
+      "source": "Sharpen",
+      "count": 30,
+      "ok": true,
+      "timestamp": "2026-12-04T18:47:56.121316+00:00"
+    },
+    {
+      "feed": "toronto_events",
+      "source": "Monarch",
+      "count": 39,
+      "ok": true,
+      "timestamp": "2026-12-04T18:47:56.326540+00:00"
+    },
+    {
+      "feed": "media_recs",
+      "source": "ReactorMag",
+      "count": 30,
+      "ok": true,
+      "timestamp": "2026-12-04T18:48:03.089466+00:00"
+    },
+    {
+      "feed": "media_recs",
+      "source": "RogerEbert",
+      "count": 10,
+      "ok": true,
+      "timestamp": "2026-12-04T18:48:03.212172+00:00"
+    },
+    {
+      "feed": "media_recs",
+      "source": "Eurogamer",
+      "count": 30,
+      "ok": true,
+      "timestamp": "2026-12-04T18:48:03.367861+00:00"
+    },
+    {
+      "feed": "media_recs",
+      "source": "AVClub",
+      "count": 30,
+      "ok": true,
+      "timestamp": "2026-12-04T18:48:03.561757+00:00"
+    },
+    {
+      "feed": "media_recs",
+      "source": "Slant",
+      "count": 20,
+      "ok": true,
+      "timestamp": "2026-12-04T18:48:03.659378+00:00"
+    },
+    {
+      "feed": "fun",
+      "source": "XKCD",
+      "count": 5,
+      "ok": true,
+      "timestamp": "2026-12-04T18:48:22.337034+00:00"
+    },
+    {
+      "feed": "starcraft",
+      "source": "Blizzard",
+      "count": 24,
+      "ok": true,
+      "timestamp": "2026-12-04T18:48:22.522833+00:00"
+    },
+    {
+      "feed": "shambhala",
+      "source": "Shambhala",
+      "count": 13,
+      "ok": true,
+      "timestamp": "2026-12-04T18:48:22.786511+00:00"
+    }
+  ]
+}
