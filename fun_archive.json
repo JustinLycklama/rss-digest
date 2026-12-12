@@ -1,0 +1,90 @@
+[
+  {
+    "guid": "7e7da545a25ec93bff4d9984b69b6427f62c2df4",
+    "source": "XKCD",
+    "title": "Bank Exchange",
+    "desc": "",
+    "link": "https://xkcd.com/3336/",
+    "image": "https://imgs.xkcd.com/comics/bank_exchange.png",
+    "pub_date": "Fri, 11 Dec 2026 05:00:00 +0000",
+    "added_at": "2026-12-12T03:05:10.310548+00:00",
+    "display_date": "Sat, 12 Dec 2026 01:05:10 +0000"
+  },
+  {
+    "guid": "6c2f998b5770699dbd291a91fcb4eafa19552979",
+    "source": "XKCD",
+    "title": "Restrictions",
+    "desc": "",
+    "link": "https://xkcd.com/3335/",
+    "image": "https://imgs.xkcd.com/comics/restrictions.png",
+    "pub_date": "Wed, 09 Dec 2026 05:00:00 +0000",
+    "added_at": "2026-12-10T00:40:40.870393+00:00",
+    "display_date": "Wed, 09 Dec 2026 23:24:53 +0000"
+  },
+  {
+    "guid": "dbffa95fcd41d3e06d5cbd9a51dcff6227d9eee7",
+    "source": "XKCD",
+    "title": "Metacleaner",
+    "desc": "",
+    "link": "https://xkcd.com/3334/",
+    "image": "https://imgs.xkcd.com/comics/metacleaner.png",
+    "pub_date": "Mon, 07 Dec 2026 05:00:00 +0000",
+    "added_at": "2026-12-07T23:40:11.275602+00:00",
+    "display_date": "Mon, 07 Dec 2026 21:54:49 +0000"
+  },
+  {
+    "guid": "1e6d1adaa01426ab5fc659fc886fa3c5c03e5c65",
+    "source": "XKCD",
+    "title": "Canal Construction",
+    "desc": "",
+    "link": "https://xkcd.com/3333/",
+    "image": "https://imgs.xkcd.com/comics/canal_construction.png",
+    "pub_date": "Fri, 04 Dec 2026 05:00:00 +0000",
+    "added_at": "2026-12-05T18:40:53.783148+00:00",
+    "display_date": "Sat, 05 Dec 2026 16:54:13 +0000"
+  },
+  {
+    "guid": "ffdb0dd252e48982c4e9e0f006a3f7273a743ebe",
+    "source": "XKCD",
+    "title": "the xkcd store is back",
+    "desc": "",
+    "link": "https://store.xkcd.com/",
+    "image": "https://imgs.xkcd.com/store_news/news_back.png",
+    "pub_date": "Thu, 03 Dec 2026 05:00:00 +0000",
+    "added_at": "2026-12-03T12:21:23.917970+00:00",
+    "display_date": "Thu, 03 Dec 2026 09:41:23 +0000"
+  },
+  {
+    "guid": "bf0862210f88c4bcc766ae58960115d83701fdbf",
+    "source": "XKCD",
+    "title": "Dark Water",
+    "desc": "",
+    "link": "https://xkcd.com/3332/",
+    "image": "https://imgs.xkcd.com/comics/dark_water.png",
+    "pub_date": "Wed, 02 Dec 2026 05:00:00 +0000",
+    "added_at": "2026-12-03T05:32:47.191593+00:00",
+    "display_date": "Thu, 03 Dec 2026 03:21:52 +0000"
+  },
+  {
+    "guid": "643e5ee092478302a650a7475083233e0e961760",
+    "source": "XKCD",
+    "title": "Home Advice",
+    "desc": "",
+    "link": "https://xkcd.com/3331/",
+    "image": "https://imgs.xkcd.com/comics/home_advice.png",
+    "pub_date": "Mon, 30 Nov 2026 05:00:00 +0000",
+    "added_at": "2026-11-30T23:10:55.893004+00:00",
+    "display_date": "Mon, 30 Nov 2026 21:10:55 +0000"
+  },
+  {
+    "guid": "1c93e287dc90d7c2b936c5dbd37576f4030f51c6",
+    "source": "XKCD",
+    "title": "Tiny Squirrels",
+    "desc": "",
+    "link": "https://xkcd.com/3330/",
+    "image": "https://imgs.xkcd.com/comics/tiny_squirrels.png",
+    "pub_date": "Fri, 27 Nov 2026 05:00:00 +0000",
+    "added_at": "2026-11-28T18:00:07.794257+00:00",
+    "display_date": "Sat, 28 Nov 2026 14:12:45 +0000"
+  }
+]
