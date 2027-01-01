@@ -1,0 +1,68 @@
+[
+  {
+    "guid": "781dcba92b843691eb13a00035cbe90df1bef697",
+    "source": "XKCD",
+    "title": "Full Control",
+    "desc": "",
+    "link": "https://xkcd.com/3344/",
+    "image": "https://imgs.xkcd.com/comics/full_control.png",
+    "pub_date": "Wed, 30 Dec 2026 05:00:00 +0000",
+    "added_at": "2026-12-31T17:44:56.625771+00:00",
+    "display_date": "Thu, 31 Dec 2026 16:08:56 +0000"
+  },
+  {
+    "guid": "ffaea8ad145a9c0927a5766dc7a4d9aa56c24ff2",
+    "source": "XKCD",
+    "title": "Leap Seconds",
+    "desc": "",
+    "link": "https://xkcd.com/3343/",
+    "image": "https://imgs.xkcd.com/comics/leap_seconds.png",
+    "pub_date": "Mon, 28 Dec 2026 05:00:00 +0000",
+    "added_at": "2026-12-29T17:46:38.977901+00:00",
+    "display_date": "Tue, 29 Dec 2026 15:17:41 +0000"
+  },
+  {
+    "guid": "13fd5dc9be821c580605123e058398202b851994",
+    "source": "XKCD",
+    "title": "Triple Slit Experiment",
+    "desc": "",
+    "link": "https://xkcd.com/3342/",
+    "image": "https://imgs.xkcd.com/comics/triple_slit_experiment.png",
+    "pub_date": "Fri, 25 Dec 2026 05:00:00 +0000",
+    "added_at": "2026-12-25T17:07:03.042385+00:00",
+    "display_date": "Fri, 25 Dec 2026 15:07:03 +0000"
+  },
+  {
+    "guid": "3adaa4be1de10e552496891def764ca858180fe1",
+    "source": "XKCD",
+    "title": "Observatory",
+    "desc": "",
+    "link": "https://xkcd.com/3341/",
+    "image": "https://imgs.xkcd.com/comics/observatory.png",
+    "pub_date": "Wed, 23 Dec 2026 05:00:00 +0000",
+    "added_at": "2026-12-23T17:04:32.332847+00:00",
+    "display_date": "Wed, 23 Dec 2026 15:42:15 +0000"
+  },
+  {
+    "guid": "f38cf73c0ae1a9a322a0ad4c8a09f6e87d9f814b",
+    "source": "XKCD",
+    "title": "Landing Rockets",
+    "desc": "",
+    "link": "https://xkcd.com/3340/",
+    "image": "https://imgs.xkcd.com/comics/landing_rockets.png",
+    "pub_date": "Mon, 21 Dec 2026 05:00:00 +0000",
+    "added_at": "2026-12-21T19:43:01.142074+00:00",
+    "display_date": "Mon, 21 Dec 2026 17:46:15 +0000"
+  },
+  {
+    "guid": "fd6b91eb15d6b4a1e21a6fe7d8c1eab3c4e30b6a",
+    "source": "XKCD",
+    "title": "Monthly",
+    "desc": "",
+    "link": "https://xkcd.com/3339/",
+    "image": "https://imgs.xkcd.com/comics/monthly.png",
+    "pub_date": "Fri, 18 Dec 2026 05:00:00 +0000",
+    "added_at": "2026-12-19T15:25:25.512235+00:00",
+    "display_date": "Sat, 19 Dec 2026 13:46:06 +0000"
+  }
+]
